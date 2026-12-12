@@ -2,13 +2,12 @@
 
 A web-based Blood Bank Management System built with **Java Servlets, JSP, JDBC and MySQL**. It helps a blood bank manage donors, track blood stock by group, and handle blood requests from recipients, all from a single dashboard.
 
-## 🎥 Demo Video
-Watch the demo in the media folder.
-
-
 ## 📖 What is this system?
 Blood banks need to know three things at any moment: **who can donate**, **how much blood is in stock**, and **who is asking for it**. This system keeps all three in one place.
 Staff can register donors, update stock levels for each of the 8 blood groups, and record and process blood requests. The dashboard shows live statistics and flags blood groups that are running low.
+
+## 🎥 Demo Video
+Watch the demo in the media folder.
 
 ## ✨ Features
 - 🔐 **Authentication**: user registration, login and logout with session handling (roles: `admin` and `user`)
